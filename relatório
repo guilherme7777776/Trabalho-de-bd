@@ -1,0 +1,416 @@
+Guilherme e Renan Gimenez
+
+Não vamos fazer apresentação
+
+Estrutura da tabela
+
+Coluna	   Tipo de Dado	   Restrição
+ID	     INT PRIMARY KEY
+NOME	  VARCHAR(100)	    NOT NULL
+EMAIL	  VARCHAR(100)	NOT NULL, UNIQUE
+DATA          DATE	        NOT NULL
+NASCIMENTO	
+PAIS	   VARCHAR(50)	    NOT NULL
+CIDADE	   VARCHAR(50)      NOT NULL
+TELEFONE   VARCHAR(20)	 NOT NULL, UNIQUE
+
+Foram executados 27 testes SQL no total, correspondentes às consultas de verificação de dependência(ID, EMAIL, TELEFONE, NOME, PAIS, CIDADE, DATA_NASCIMENTO).
+
+O programa rodou em menos de um segundo
+
+Por que limitar em 3 atributos no lado esquerdo? O que aconteceria com 4, 5, 6
+atributos?:
+Limitar a até 3 atributos no lado esquerdo de uma dependência funcional serve para reduzir a complexidade do teste. Além disso, dependências com muitos atributos à esquerda tendem a ser pouco significativas, já que dificilmente representam relações reais entre dados
+
+dependencias encontradas:
+
+email, data_nascimento, telefone → pais
+bd.js:99
+email, data_nascimento, telefone → cidade
+bd.js:99
+email, pais, cidade → id
+bd.js:99
+email, pais, cidade → nome
+bd.js:99
+email, pais, cidade → data_nascimento
+bd.js:99
+email, pais, cidade → telefone
+bd.js:99
+email, pais, telefone → id
+bd.js:99
+email, pais, telefone → nome
+bd.js:99
+email, pais, telefone → data_nascimento
+bd.js:99
+email, pais, telefone → cidade
+bd.js:99
+email, cidade, telefone → id
+bd.js:99
+email, cidade, telefone → nome
+bd.js:99
+email, cidade, telefone → data_nascimento
+bd.js:99
+email, cidade, telefone → pais
+bd.js:99
+nome, data_nascimento, cidade → id
+bd.js:99
+nome, data_nascimento, cidade → email
+bd.js:99
+nome, data_nascimento, cidade → pais
+bd.js:99
+nome, data_nascimento, cidade → telefone
+bd.js:99
+nome, data_nascimento, telefone → id
+bd.js:99
+nome, data_nascimento, telefone → email
+bd.js:99
+nome, data_nascimento, telefone → pais
+bd.js:99
+nome, data_nascimento, telefone → cidade
+bd.js:99
+nome, pais, cidade → id
+bd.js:99
+nome, pais, cidade → email
+bd.js:99
+nome, pais, cidade → data_nascimento
+bd.js:99
+nome, pais, cidade → telefone
+bd.js:99
+nome, pais, telefone → id
+bd.js:99
+nome, pais, telefone → email
+bd.js:99
+nome, pais, telefone → data_nascimento
+bd.js:99
+nome, pais, telefone → cidade
+bd.js:99
+nome, cidade, telefone → id
+bd.js:99
+nome, cidade, telefone → email
+bd.js:99
+nome, cidade, telefone → data_nascimento
+bd.js:99
+nome, cidade, telefone → pais
+bd.js:99
+email, data_nascimento, pais → id
+bd.js:99
+email, data_nascimento, pais → nome
+bd.js:99
+email, data_nascimento, pais → cidade
+bd.js:99
+email, data_nascimento, pais → telefone
+bd.js:99
+email, data_nascimento, cidade → id
+bd.js:99
+email, data_nascimento, cidade → nome
+bd.js:99
+email, data_nascimento, cidade → pais
+bd.js:99
+email, data_nascimento, cidade → telefone
+bd.js:99
+email, data_nascimento, telefone → id
+bd.js:99
+email, data_nascimento, telefone → nome
+id, pais, cidade → data_nascimento
+bd.js:99
+id, pais, cidade → telefone
+bd.js:99
+id, pais, telefone → nome
+bd.js:99
+id, pais, telefone → email
+bd.js:99
+id, pais, telefone → data_nascimento
+bd.js:99
+id, pais, telefone → cidade
+bd.js:99
+id, cidade, telefone → nome
+bd.js:99
+id, cidade, telefone → email
+bd.js:99
+id, cidade, telefone → data_nascimento
+bd.js:99
+id, cidade, telefone → pais
+bd.js:99
+nome, email, data_nascimento → id
+bd.js:99
+id, email, data_nascimento → cidade
+bd.js:99
+id, email, data_nascimento → telefone
+bd.js:99
+id, email, pais → nome
+bd.js:99
+id, email, pais → data_nascimento
+bd.js:99
+id, email, pais → cidade
+bd.js:99
+id, email, pais → telefone
+bd.js:99
+id, email, cidade → nome
+bd.js:99
+id, email, cidade → data_nascimento
+bd.js:99
+id, email, cidade → pais
+bd.js:99
+id, email, cidade → telefone
+bd.js:99
+id, email, telefone → nome
+bd.js:99
+id, email, telefone → data_nascimento
+bd.js:99
+id, email, telefone → pais
+bd.js:99
+id, email, telefone → cidade
+bd.js:99
+id, data_nascimento, pais → nome
+bd.js:99
+id, data_nascimento, pais → email
+bd.js:99
+id, data_nascimento, pais → cidade
+bd.js:99
+id, data_nascimento, pais → telefone
+bd.js:99
+id, data_nascimento, cidade → nome
+bd.js:99
+id, data_nascimento, cidade → email
+bd.js:99
+id, data_nascimento, cidade → pais
+bd.js:99
+id, data_nascimento, cidade → telefone
+bd.js:99
+id, data_nascimento, telefone → nome
+bd.js:99
+id, data_nascimento, telefone → email
+bd.js:99
+id, data_nascimento, telefone → pais
+bd.js:99
+id, data_nascimento, telefone → cidade
+bd.js:99
+id, pais, cidade → nome
+bd.js:99
+id, pais, cidade → email
+cidade, telefone → id
+bd.js:99
+cidade, telefone → nome
+bd.js:99
+cidade, telefone → email
+bd.js:99
+cidade, telefone → data_nascimento
+bd.js:99
+cidade, telefone → pais
+bd.js:99
+id, nome, email → data_nascimento
+bd.js:99
+id, nome, email → pais
+bd.js:99
+id, nome, email → cidade
+bd.js:99
+id, nome, email → telefone
+bd.js:99
+id, nome, data_nascimento → email
+bd.js:99
+id, nome, data_nascimento → pais
+bd.js:99
+id, nome, data_nascimento → cidade
+bd.js:99
+id, nome, data_nascimento → telefone
+bd.js:99
+id, nome, pais → email
+bd.js:99
+id, nome, pais → data_nascimento
+bd.js:99
+id, nome, pais → cidade
+bd.js:99
+id, nome, pais → telefone
+bd.js:99
+id, nome, cidade → email
+bd.js:99
+id, nome, cidade → data_nascimento
+bd.js:99
+id, nome, cidade → pais
+bd.js:99
+id, nome, cidade → telefone
+bd.js:99
+id, nome, telefone → email
+bd.js:99
+id, nome, telefone → data_nascimento
+bd.js:99
+id, nome, telefone → pais
+bd.js:99
+id, nome, telefone → cidade
+bd.js:99
+id, email, data_nascimento → nome
+bd.js:99
+id, email, data_nascimento → pais
+bd.js:99
+id, email, data_nascimento → cidade
+bd.js:99
+id, email, data_nascimento → telefone
+email, cidade → data_nascimento
+bd.js:99
+email, cidade → pais
+bd.js:99
+email, cidade → telefone
+bd.js:99
+email, telefone → id
+bd.js:99
+email, telefone → nome
+bd.js:99
+email, telefone → data_nascimento
+bd.js:99
+email, telefone → pais
+bd.js:99
+email, telefone → cidade
+bd.js:99
+data_nascimento, pais → id
+bd.js:99
+data_nascimento, pais → nome
+bd.js:99
+data_nascimento, pais → email
+bd.js:99
+data_nascimento, pais → cidade
+bd.js:99
+data_nascimento, pais → telefone
+bd.js:99
+data_nascimento, cidade → id
+bd.js:99
+data_nascimento, cidade → nome
+bd.js:99
+data_nascimento, cidade → email
+bd.js:99
+data_nascimento, cidade → pais
+bd.js:99
+data_nascimento, cidade → telefone
+bd.js:99
+data_nascimento, telefone → id
+bd.js:99
+data_nascimento, telefone → nome
+bd.js:99
+data_nascimento, telefone → email
+bd.js:99
+data_nascimento, telefone → pais
+bd.js:99
+data_nascimento, telefone → cidade
+bd.js:99
+pais, telefone → id
+bd.js:99
+pais, telefone → nome
+bd.js:99
+pais, telefone → email
+bd.js:99
+pais, telefone → data_nascimento
+bd.js:99
+pais, telefone → cidade
+nome, pais → id
+bd.js:99
+nome, pais → email
+bd.js:99
+nome, pais → data_nascimento
+bd.js:99
+nome, pais → cidade
+bd.js:99
+nome, pais → telefone
+bd.js:99
+nome, cidade → id
+bd.js:99
+nome, cidade → email
+bd.js:99
+nome, cidade → data_nascimento
+bd.js:99
+nome, cidade → pais
+bd.js:99
+nome, cidade → telefone
+bd.js:99
+nome, telefone → id
+bd.js:99
+nome, telefone → email
+bd.js:99
+nome, telefone → data_nascimento
+bd.js:99
+nome, telefone → pais
+bd.js:99
+nome, telefone → cidade
+bd.js:99
+email, data_nascimento → id
+email, data_nascimento → nome
+email, data_nascimento → pais
+email, data_nascimento → cidade
+email, data_nascimento → telefone
+email, pais → id
+email, pais → nome
+email, pais → data_nascimento
+email, pais → cidade
+email, pais → telefone
+email, cidade → id
+email, cidade → nome
+id, data_nascimento → pais
+id, data_nascimento → cidade
+id, data_nascimento → telefone
+id, pais → nome
+id, pais → email
+id, pais → data_nascimento
+id, pais → cidade
+id, pais → telefone
+id, cidade → nome
+id, cidade → email
+id, cidade → data_nascimento
+id, cidade → pais
+id, cidade → telefone
+id, telefone → nome
+id, telefone → email
+id, telefone → data_nascimento
+id, telefone → pais
+id, telefone → cidade
+nome, email → id
+nome, email → data_nascimento
+nome, email → pais
+nome, email → cidade
+nome, email → telefone
+nome, data_nascimento → id
+nome, data_nascimento → email
+nome, data_nascimento → pais
+nome, data_nascimento → cidade
+nome, data_nascimento → telefone
+email → cidade
+email → telefone
+data_nascimento → id
+data_nascimento → nome
+data_nascimento → email
+data_nascimento → pais
+data_nascimento → cidade
+data_nascimento → telefone
+cidade → pais
+telefone → id
+telefone → nome
+telefone → email
+telefone → data_nascimento
+telefone → pais
+telefone → cidade
+id, nome → email
+id, nome → data_nascimento
+id, nome → pais
+id, nome → cidade
+id, nome → telefone
+id, email → nome
+id, email → data_nascimento
+id, email → pais
+id, email → cidade
+id, email → telefone
+id, data_nascimento → nome
+id, data_nascimento → email
+id → nome
+id → email
+id → data_nascimento
+id → pais
+id → cidade
+id → telefone
+nome → id
+nome → email
+nome → data_nascimento
+nome → pais
+nome → cidade
+nome → telefone
+email → id
+email → nome
+email → data_nascimento
+email → pais
+
